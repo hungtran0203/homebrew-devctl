@@ -2,27 +2,27 @@
 class Devctl < Formula
   desc "devctl: personal infrastructure control plane CLI"
   homepage "https://devctl.next-qr.com"
-  version "0.1.6"
+  version "0.1.7"
 
   on_macos do
     on_arm do
-      url "https://devctl-dl.next-qr.com/cli/stable/0.1.6/devctl-aarch64-apple-darwin.tar.xz"
-      sha256 "0fada3562cea71fafcd15682b7ea2e87897fd6d7611c8ecca8ddea403e84d4dc"
+      url "https://devctl-dl.next-qr.com/cli/stable/0.1.7/devctl-aarch64-apple-darwin.tar.xz"
+      sha256 "e1c317fd7b25a60d923b6f82a94505e337b38881a3da72853762fa60ea06d687"
     end
     on_intel do
-      url "https://devctl-dl.next-qr.com/cli/stable/0.1.6/devctl-x86_64-apple-darwin.tar.xz"
-      sha256 "2d9f6c1454ab8ee25fbd153a274d54f9c1e59ca08dba72a57545f9dfb8c6045b"
+      url "https://devctl-dl.next-qr.com/cli/stable/0.1.7/devctl-x86_64-apple-darwin.tar.xz"
+      sha256 "798bd074d6b25c738c3943c7ce63da9394c32fff91235969b10bcfdc2c960bda"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://devctl-dl.next-qr.com/cli/stable/0.1.6/devctl-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "a19e8b3ab212b1e6ee72e8050f381c0881528cce5b634615ea0d996a91c8dfab"
+      url "https://devctl-dl.next-qr.com/cli/stable/0.1.7/devctl-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "dc33d0f39263446bbf5ef7cee574214dab3fdc186afa6997e49b0dc32b8dd48a"
     end
     on_intel do
-      url "https://devctl-dl.next-qr.com/cli/stable/0.1.6/devctl-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "68c04f8a828bbdcb2b8a60dfc63c38e82f1879a88da7060ca986aabdcbb7fb81"
+      url "https://devctl-dl.next-qr.com/cli/stable/0.1.7/devctl-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "899c298626113930944bf0a6157e81225979640e8281b1eb972a0de835e5bb0f"
     end
   end
 
